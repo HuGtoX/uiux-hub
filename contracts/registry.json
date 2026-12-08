@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "skills": {
+    "uiux-project-init": ".agents/skills/uiux-project-init/SKILL.md",
+    "uiux-router": ".agents/skills/uiux-router/SKILL.md",
+    "ui-design": ".agents/skills/ui-design/SKILL.md",
+    "ui-implement": ".agents/skills/ui-implement/SKILL.md",
+    "ui-review": ".agents/skills/ui-review/SKILL.md",
+    "ui-verify": ".agents/skills/ui-verify/SKILL.md",
+    "ui-ux-pro-max": ".agents/skills/ui-ux-pro-max/SKILL.md",
+    "design-taste-frontend": ".agents/skills/design-taste-frontend/SKILL.md",
+    "impeccable": ".agents/skills/impeccable/SKILL.md",
+    "animate": ".agents/skills/animate/SKILL.md",
+    "review-animations": ".agents/skills/review-animations/SKILL.md"
+  },
+  "rules": {
+    "none": [],
+    "unclear": [],
+    "project-init": [
+      "uiux-project-init"
+    ],
+    "tiny-ui": [
+      "ui-implement"
+    ],
+    "new-page": [
+      "ui-design",
+      "ui-implement",
+      "ui-verify"
+    ],
+    "existing-ui": [
+      "ui-implement",
+      "ui-verify"
+    ],
+    "complex-ui": [
+      "ui-design",
+      "ui-implement",
+      "ui-review",
+      "ui-verify"
+    ],
+    "review-only": [
+      "ui-review"
+    ],
+    "verify-only": [
+      "ui-verify"
+    ]
+  },
+  "focus": {
+    "visual-baseline": {
+      "slot": "after-init",
+      "intents": [
+        "project-init"
+      ],
+      "skill": "ui-ux-pro-max"
+    },
+    "design-research": {
+      "skill": "ui-ux-pro-max",
+      "slot": "before-implement",
+      "intents": [
+        "new-page",
+        "existing-ui",
+        "complex-ui"
+      ]
+    },
+    "visual-direction": {
+      "skill": "design-taste-frontend",
+      "slot": "before-implement",
+      "intents": [
+        "new-page",
+        "existing-ui",
+        "complex-ui"
+      ]
+    },
+    "visual-critique": {
+      "skill": "impeccable",
+      "slot": "review",
+      "intents": [
+        "review-only",
+        "new-page",
+        "existing-ui",
+        "complex-ui"
+      ]
+    },
+    "motion-design": {
+      "skill": "animate",
+      "slot": "before-implement",
+      "intents": [
+        "new-page",
+        "existing-ui",
+        "complex-ui"
+      ]
+    },
+    "motion-critique": {
+      "skill": "review-animations",
+      "slot": "review",
+      "intents": [
+        "review-only",
+        "existing-ui",
+        "complex-ui"
+      ]
+    }
+  },
+  "originalSkills": {
+    "ui-ux-pro-max": {
+      "runtime": "Python 3"
+    },
+    "design-taste-frontend": {
+      "runtime": "Node.js 24 (Hub); Chrome, Edge or Chromium for browser checks; ffmpeg optional"
+    },
+    "impeccable": {
+      "runtime": "Impeccable engine 0.1.35 (Windows x64 bundled; other platforms need the matching official engine)"
+    },
+    "animate": {
+      "runtime": "No additional runtime for Skill guidance; reuse the project tools"
+    },
+    "review-animations": {
+      "runtime": "No additional runtime for source review; real motion checks need a browser"
+    }
+  }
+}

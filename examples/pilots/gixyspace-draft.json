@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "mode": "read-only",
+  "project": "GixySpace",
+  "category": "ai-creative",
+  "assessment": {
+    "facts": {
+      "positioning": { "state": "documented", "value": "AI 短剧创作，基础对话用来验证 AI 能力，不等同于完整制作流程。", "source": "docs/architecture/rebuild/project-context.md" },
+      "audience": { "state": "unknown" },
+      "coreFlow": { "state": "unknown" },
+      "experience": { "state": "unknown" },
+      "devices": { "state": "documented", "value": "当前工程默认只验证桌面端。", "source": "AGENTS.md" }
+    }
+  },
+  "capabilities": [
+    { "name": "已有设计 Token 和组件基座", "disposition": "reuse", "why": "仓库已有 /foundation、共享组件和 Token，试点不另起样式体系。" },
+    { "name": "媒体任务状态与可恢复交互", "disposition": "prepare", "why": "若优先验证带图分镜到粗剪，重点是保存修订、渲染与失败后恢复。" },
+    { "name": "全新视频编辑器与动效库", "disposition": "defer", "why": "现有证据不支持将其作为第一轮 UIUX Hub 试点需求。" }
+  ],
+  "decisions": [
+    { "title": "复用已有 UI 基线，不新增默认视觉风格", "rule": "首轮读取现有 Token 与 /foundation 作为已有实现基线；产品方向另行确认。", "why": "对话与组件基座的既有设计不等于短剧创作体验的最终定义。", "source": "apps/frontend/gixyspace-web/src/styles/tokens.css" }
+  ],
+  "checks": ["只读试点不安装 Skill、不写入资料；技术与功能状态只报告所见证据。"]
+}

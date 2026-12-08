@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "mode": "write-proposed",
+  "project": "Ops Dashboard Fixture",
+  "category": "operations-dashboard",
+  "assessment": {
+    "facts": {
+      "positioning": { "state": "documented", "value": "Triage failed import jobs", "source": "README.md" },
+      "audience": { "state": "documented", "value": "Operations analysts", "source": "README.md" },
+      "coreFlow": { "state": "documented", "value": "Find a failed job and retry without losing focus", "source": "README.md" },
+      "experience": { "state": "documented", "value": "Scannable job density over decorative motion", "source": "README.md" },
+      "devices": { "state": "documented", "value": "Desktop for the fixture", "source": "README.md" }
+    }
+  },
+  "capabilities": [
+    { "name": "Tabular operations patterns", "disposition": "reuse", "why": "Stable columns and text statuses support triage." },
+    { "name": "Keyboard and retry verification", "disposition": "prepare", "why": "A failed retry must preserve action focus and block duplicates." },
+    { "name": "Decorative motion and charts", "disposition": "defer", "why": "The first flow is triage, not analytics." }
+  ],
+  "decisions": [
+    { "title": "Scan the queue by row", "rule": "Keep job IDs, written statuses and actions in stable columns; use existing spacing and focus tokens.", "why": "Operators must compare adjacent jobs quickly.", "source": "README.md" },
+    { "title": "Preserve focus and failed job context", "rule": "Report retry state in the row and a live status region. Leave the action focused and restore retry availability after an error.", "why": "An operator using the keyboard can retry without navigating the queue again." }
+  ],
+  "checks": ["Keyboard navigation reaches the retry control; the affected row remains visible and focused after failure.", "Retry can run after failure and moves the job to queued; repeat activation is ignored while busy."]
+}

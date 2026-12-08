@@ -1,0 +1,88 @@
+{
+  "taste": {
+    "repository": "https://github.com/Leonxlnx/taste-skill",
+    "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "license": "MIT",
+    "skills": [
+      "uiux-taste"
+    ],
+    "files": [
+      {
+        "file": "legacy/v0.2/uiux-taste/references/upstream/LICENSE",
+        "source": "LICENSE",
+        "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df"
+      },
+      {
+        "file": "legacy/v0.2/uiux-taste/references/upstream/layout.md",
+        "source": "skills/taste-skill/references/layout-v4.md",
+        "sha256": "6316217db46993977700cf4203cc29f96cad0d7bf3a97e877241b1be0901fd19"
+      },
+      {
+        "file": "legacy/v0.2/uiux-taste/references/upstream/visual-system.md",
+        "source": "skills/taste-skill/references/system.md",
+        "sha256": "f6bfbdb36b49c4584b4fd10ff24e9e97098bd93d09da3e08e8424500ee641d01"
+      }
+    ]
+  },
+  "impeccable": {
+    "repository": "https://github.com/pbakaus/impeccable",
+    "commit": "69b9fe284c5f6566bb6766bb6c87e6ee12ea0ce5",
+    "license": "Apache-2.0",
+    "skills": [
+      "uiux-impeccable"
+    ],
+    "files": [
+      {
+        "file": "legacy/v0.2/uiux-impeccable/references/upstream/LICENSE",
+        "source": "LICENSE",
+        "sha256": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812"
+      },
+      {
+        "file": "legacy/v0.2/uiux-impeccable/references/upstream/NOTICE.md",
+        "source": "NOTICE.md",
+        "sha256": "01bf53e5d24d64e19e9e1c33b24c37cef0d314323df7bf678c6ba22d4528a115"
+      },
+      {
+        "file": "legacy/v0.2/uiux-impeccable/references/upstream/critique-rubric.md",
+        "source": ".agents/skills/impeccable/reference/critique-rubric.md",
+        "sha256": "ba070404e3f61c62b40c25a5d096b803825408de12a0fbb559b1587c89692866"
+      },
+      {
+        "file": "legacy/v0.2/uiux-impeccable/references/upstream/craft-floor.md",
+        "source": ".agents/skills/impeccable/reference/craft-floor.md",
+        "sha256": "62127d8e29b9967b0f8c67f5e68a35574fd2f42a773e341243db8531c09981e7"
+      }
+    ]
+  },
+  "emil": {
+    "repository": "https://github.com/emilkowalski/skills",
+    "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "license": "MIT",
+    "skills": [
+      "uiux-emil-animate",
+      "uiux-emil-review"
+    ],
+    "files": [
+      {
+        "file": "legacy/v0.2/uiux-emil-animate/references/upstream/LICENSE",
+        "source": "LICENSE",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+      },
+      {
+        "file": "legacy/v0.2/uiux-emil-animate/references/upstream/recipes.md",
+        "source": "skills/animate/RECIPES.md",
+        "sha256": "129cddcba35dedacd307ef2de7f2c71e6d23efd9c1756dde44168241207581f9"
+      },
+      {
+        "file": "legacy/v0.2/uiux-emil-review/references/upstream/LICENSE",
+        "source": "LICENSE",
+        "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+      },
+      {
+        "file": "legacy/v0.2/uiux-emil-review/references/upstream/standards.md",
+        "source": "skills/review-animations/STANDARDS.md",
+        "sha256": "2d2c28e9fe98dd55a879bafa1684827c812eb31f6b63fe578141d3978ddc664e"
+      }
+    ]
+  }
+}

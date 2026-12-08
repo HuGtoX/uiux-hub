@@ -1,0 +1,9 @@
+# These upstream files are pinned by byte digest; preserve upstream line endings.
+.agents/skills/**/references/upstream/** -text
+.agents/skills/ui-ux-pro-max/** -text
+legacy/v0.2/**/references/upstream/** -text
+.agents/skills/design-taste-frontend/** -text
+.agents/skills/impeccable/** -text
+.agents/skills/animate/** -text
+.agents/skills/review-animations/** -text
+scripts/cli.mjs text eol=lf

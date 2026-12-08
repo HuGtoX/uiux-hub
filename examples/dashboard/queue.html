@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Import queue</title><link rel="stylesheet" href="dashboard.css"><script src="queue.js" defer></script></head>
+<body>
+<main>
+  <a href="index.html">Operations dashboard</a>
+  <h1>Import queue</h1>
+  <p>Review failed imports and retry after checking their status.</p>
+  <table>
+    <caption>Recent import jobs</caption>
+    <thead><tr><th scope="col">Job</th><th scope="col">Status</th><th scope="col">Action</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Import 1042</th><td id="job-status" class="failure">Failed · source timeout</td><td><button id="retry" aria-label="Retry Import 1042">Retry</button></td></tr>
+      <tr><th scope="row">Import 1041</th><td>Complete</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <p id="announcement" role="status" aria-atomic="true"></p>
+</main>
+</body>
+</html>

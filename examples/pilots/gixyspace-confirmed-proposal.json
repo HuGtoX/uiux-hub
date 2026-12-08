@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "mode": "read-only",
+  "project": "GixySpace",
+  "category": "ai-creative",
+  "assessment": {
+    "facts": {
+      "positioning": { "state": "documented", "value": "面向 AI 短剧创作，基础对话用于验证 AI 能力。", "source": "docs/architecture/rebuild/project-context.md" },
+      "audience": { "state": "confirmed", "value": "个人短剧创作者。" },
+      "coreFlow": { "state": "confirmed", "value": "带图分镜到粗剪导出。" },
+      "experience": { "state": "confirmed", "value": "优先简单和创作连续性，保留现有视觉风格。" },
+      "devices": { "state": "documented", "value": "首轮沿用现有桌面验收范围。", "source": "docs/architecture/rebuild/ui-foundation.md" }
+    }
+  },
+  "capabilities": [
+    { "name": "现有视觉语言与基础组件", "disposition": "reuse", "why": "沿用项目 Token、深浅主题、按钮、表单、弹窗和反馈组件。" },
+    { "name": "现有分镜和粗剪路径", "disposition": "reuse", "why": "以当前工作树的流程提示、已保存修订与粗剪面板为设计起点，具体运行能力需单独验证。" },
+    { "name": "可理解的状态与连续性", "disposition": "prepare", "why": "细化未保存、缺图、提交、渲染、取消、查询失败、下载和离开时的恢复路径。" },
+    { "name": "完整视频编辑器和新增动效依赖", "disposition": "defer", "why": "超出首轮静帧粗剪路径，现有证据未支持新增依赖。" },
+    { "name": "移动端验收与协作流程", "disposition": "defer", "why": "首轮以桌面个人创作闭环为范围。" }
+  ],
+  "decisions": [
+    { "title": "沿用现有设计语言", "rule": "继续使用现有语义 Token、深浅主题和通用组件；以清晰层级与低噪音反馈为主，不另建样式体系。", "why": "保持产品视觉连续性并避免维护平行规范。", "source": "docs/architecture/rebuild/ui-foundation.md" },
+    { "title": "分镜准备与保存", "rule": "显示已配图数量、未保存状态及下一步；缺图明确镜头并提供返回补图的路径，先保存已编辑样稿再导出。", "why": "让创作者知道阻塞原因并保持上下文。", "source": "apps/frontend/gixyspace-web/src/components/storyboards/storyboard-workflow.tsx" },
+    { "title": "逐镜设置与导出", "rule": "在现有面板按保存顺序设置时长和可选字幕，显示总时长、视频格式及设置和成片的保留边界，校验问题定位到镜头。", "why": "避免引入时间轴，保留创作任务的可理解性。", "source": "apps/frontend/gixyspace-web/src/components/storyboards/rough-cut-panel.tsx" },
+    { "title": "等待、异常与恢复", "rule": "清楚区分提交、渲染、取消、查询中断、失败和成功；不伪造进度，查询中断先重新查询，失败后保留可恢复的设置与上次成功结果。", "why": "用户能够辨别任务是否仍在运行，避免重复触发和丢失成果。" },
+    { "title": "结果与离开", "rule": "下载前说明暂存期限；重导不覆盖上次成功产物；离开可能导致设置重置时明确提醒并提供继续编辑的选择。", "why": "让创作者理解哪些成果已保存，哪些仍是临时状态。" }
+  ],
+  "checks": [
+    "桌面深浅主题下，用户能够识别分镜是否保存、缺图镜头及下一步操作，且不依赖颜色判断。",
+    "每镜时长和字幕约束、总时长及视频格式可见；校验错误与对应输入或镜头关联。",
+    "渲染中不能重复启动；状态查询中断后可重新查询，不把未知状态当成失败或成功。",
+    "失败或取消后说明可执行的下一步，已成功的上一份成片仍可按实际有效期下载。",
+    "重导和离开时准确说明临时设置与成片的保留范围，不承诺刷新或重启后恢复。",
+    "键盘可完成设置、渲染、取消和下载；弹窗打开与关闭时焦点有可理解的落点。"
+  ]
+}
